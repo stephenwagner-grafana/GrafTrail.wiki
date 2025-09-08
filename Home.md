@@ -1,3 +1,4 @@
 Welcome to the GrafTrail wiki!
 
-![graftrail](https://github.com/user-attachments/assets/dc1992f7-d3d4-48e5-ad70-9d19c9ce1ddf)
+![graftrail](https://github.com/user-attachments/assets/e47cb56b-05da-46ca-b608-cc68b6792ebf)
+
